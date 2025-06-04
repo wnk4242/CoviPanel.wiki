@@ -1,6 +1,4 @@
 # Install Tampermonkey and activate userscript
-#### [Made by Naike with Scribe](https://scribehow.com/shared/Install_Tampermonkey_and_activate_userscript__PWVLfjQ0QQ2zH6QDZ5W42w)
-
 
 **1\. Install Tampermonkey Extension**
   - Open the [Chrome Web Store](https://chromewebstore.google.com/?utm_source=ext_app_menu).
