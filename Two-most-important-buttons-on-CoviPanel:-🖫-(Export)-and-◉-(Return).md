@@ -6,7 +6,7 @@
 
 ---
 
-2\. 2\. To start a new screening session before completing the current one, **click and hold** the **🖫 (Export)** button. After holding for 0.2 seconds, a floating menu will appear. Click **"⟳ Save and restart"** to end the current session and begin a new one.
+2\. To start a new screening session before completing the current one, **click and hold** the **🖫 (Export)** button. After holding for 0.2 seconds, a floating menu will appear. Click **"⟳ Save and restart"** to end the current session and begin a new one.
 
 ![](https://ajeuwbhvhr.cloudimg.io/https://colony-recorder.s3.amazonaws.com/files/2025-06-05/513bde8d-4123-474f-baca-a14fdeba544b/ascreenshot.jpeg?tl_px=21,228&br_px=1003,777&force_format=jpeg&q=100&width=983&wat_scale=87&wat=1&wat_opacity=1&wat_gravity=northwest&wat_url=https://colony-recorder.s3.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=488,153)
 
