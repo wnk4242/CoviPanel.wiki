@@ -1,6 +1,6 @@
 # Simple navigation: 🖫 (Export and restart) and ◉ (Return) (IMPORTANT)
 
-1\. You can export your screening decisions to a CSV file by clicking the **🖫 (Export)** button.
+1\. You can export your screening decisions to a CSV file by clicking the **🖫** button.
 
 ![](https://ajeuwbhvhr.cloudimg.io/https://colony-recorder.s3.amazonaws.com/files/2025-06-05/94fa2282-3ddf-42d7-9932-93df6d734f65/ascreenshot.jpeg?tl_px=17,224&br_px=1000,774&force_format=jpeg&q=100&width=983&wat_scale=87&wat=1&wat_opacity=1&wat_gravity=northwest&wat_url=https://colony-recorder.s3.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=412,121)
 
