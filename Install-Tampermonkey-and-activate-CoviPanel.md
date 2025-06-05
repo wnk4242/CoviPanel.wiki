@@ -1,4 +1,4 @@
-# Install Tampermonkey and activate userscript
+# Install Tampermonkey and activate CoviPanel
 
 **1\. Install Tampermonkey Extension**
   - Open the [Chrome Web Store](https://chromewebstore.google.com/?utm_source=ext_app_menu).
