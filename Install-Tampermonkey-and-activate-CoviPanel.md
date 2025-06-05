@@ -34,7 +34,7 @@
 
 **5\. Paste the CoviPanel Code**
   - Rmove all default code from the Tampermonkey script editor before pasting the CoviPanel code.
-  - Open the `CoviPanel-1.0.user.js` file from the repository.
+  - Download and open the `CoviPanel-1.0.user.js` file (or the newest version) from the repository.
   - Copy the entire contents of the script and paste them into the script editor.
   - Press **Ctrl + S** (or **Cmd + S** on Mac) to save the script.
 
