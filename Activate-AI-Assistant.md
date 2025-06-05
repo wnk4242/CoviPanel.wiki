@@ -1,5 +1,4 @@
 # AI section tour
-#### [Made by Naike with Scribe](https://scribehow.com/shared/AI_section_tour__pCXt8-2kRzy_B8mFU2JGDQ)
 
 
 1\. Before generating an API key, visit <https://platform.openai.com/settings/organization/billing/overview> to ensure your OpenAI account has sufficient credits. A minimum balance of $5 is recommended.
@@ -73,6 +72,6 @@ Optionally, you can add a general prompt like in the screenshot to enable interr
 12\. The AI-generated response will be blurred by default. Click the blurred text to reveal the full content.
 
 ![](https://ajeuwbhvhr.cloudimg.io/https://colony-recorder.s3.amazonaws.com/files/2025-06-03/c87b9651-37d4-491c-b35e-6beb3c517d2c/ascreenshot.jpeg?tl_px=0,310&br_px=1376,1080&force_format=jpeg&q=100&width=1120.0&wat=1&wat_opacity=0.7&wat_gravity=northwest&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png&wat_pad=174,376)
-#### [Made with Scribe](https://scribehow.com/shared/AI_section_tour__pCXt8-2kRzy_B8mFU2JGDQ)
+
 
 
