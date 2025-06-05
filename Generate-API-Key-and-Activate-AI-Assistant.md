@@ -1,4 +1,4 @@
-# AI section tour
+# Generate API Key and Activate AI Assistant
 
 
 1\. Before generating an API key, visit <https://platform.openai.com/settings/organization/billing/overview> to ensure your OpenAI account has sufficient credits. A minimum balance of $5 is recommended.
