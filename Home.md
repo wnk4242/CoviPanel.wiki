@@ -1,1 +1,1 @@
-Welcome to the CovidenceStudyNavigator wiki!
+Welcome to the CoviPanel wiki!
