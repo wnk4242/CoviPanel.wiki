@@ -1,4 +1,4 @@
-# Two most important buttons on CoviPanel: **🖫 (Export and restart)** and **◉ (Return)**
+# Simple navigation: 🖫 (Export and restart) and ◉ (Return) (IMPORTANT)
 
 1\. You can export your screening decisions to a CSV file by clicking the **🖫 (Export)** button.
 
